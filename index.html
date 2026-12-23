@@ -3,22 +3,27 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Spoopify – Libreria musicale per Windows</title>
-<meta name="description" content="Lettore e libreria musicale per Windows: ricerca e download in MP3, tag e copertine automatici, playlist e sincronizzazione con Android. Gratuito, senza account.">
+<title>Spoopify – Libreria musicale per Windows e Android</title>
+<meta name="description" content="Lettore e libreria musicale per Windows e per Android: tag e copertine automatici, playlist, ascolto offline e sincronizzazione tra PC e telefono. Gratuito, senza account.">
 <meta name="robots" content="noindex, noarchive">
 <meta name="theme-color" content="#0b1020">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Spoopify">
-<meta property="og:description" content="Libreria musicale per Windows: ricerca, download, tag automatici e sincronizzazione con Android.">
+<meta property="og:description" content="Libreria musicale per Windows e per Android: tag automatici, playlist, ascolto offline e sincronizzazione.">
 <meta property="og:image" content="https://daxterminator.github.io/Spoopify_Releases/icona.png">
 <link rel="icon" type="image/png" href="icona.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <script src="https://cdn.jsdelivr.net/npm/iconify-icon@3.0.4/dist/iconify-icon.min.js"></script>
-<script>customElements.get('iconify-icon').addCollection({"aliases": {}, "height": 24, "icons": {"app-window": {"body": "<g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\"><rect width=\"20\" height=\"16\" x=\"2\" y=\"4\" rx=\"2\"/><path d=\"M14 4v4m4-4v4M2 8h20\"/><\/g>"}, "arrow-left": {"body": "<path fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"m12 19l-7-7l7-7m7 7H5\"/>"}, "arrow-right": {"body": "<path fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M5 12h14m-7-7l7 7l-7 7\"/>"}, "audio-lines": {"body": "<path fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M2 10v3m4-7v11m4-14v18m4-13v7m4-10v13m4-8v3\"/>"}, "battery-medium": {"body": "<g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\"><path d=\"M10 14v-4m12 4v-4M6 14v-4\"/><rect width=\"16\" height=\"12\" x=\"2\" y=\"6\" rx=\"2\"/><\/g>"}, "book-open": {"body": "<path fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M12 5v16m8.001-2A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2a5 5 0 0 1 4-2z\"/>"}, "check": {"body": "<path fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M20 6L9 17l-5-5\"/>"}, "clipboard-list": {"body": "<g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\"><rect width=\"8\" height=\"4\" x=\"8\" y=\"2\" rx=\"1\" ry=\"1\"/><path d=\"M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2m4 7h4m-4 5h4m-8-5h.01M8 16h.01\"/><\/g>"}, "clock": {"body": "<g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\"><circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"M12 6v6l4 2\"/><\/g>"}, "cloud-off": {"body": "<path fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M10.94 5.274A7 7 0 0 1 15.71 10h1.79a4.5 4.5 0 0 1 4.222 6.057m-2.926 2.753A4.5 4.5 0 0 1 17.5 19H9A7 7 0 0 1 5.79 5.78M2 2l20 20\"/>"}, "download": {"body": "<g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\"><path d=\"M12 15V3m9 12v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4\"/><path d=\"m7 10l5 5l5-5\"/><\/g>"}, "folder-open": {"body": "<path fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"m6 14l1.5-2.9A2 2 0 0 1 9.24 10H20a2 2 0 0 1 1.94 2.5l-1.54 6a2 2 0 0 1-1.95 1.5H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H18a2 2 0 0 1 2 2v2\"/>"}, "folder-plus": {"body": "<path fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M12 10v6m-3-3h6m5 7a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z\"/>"}, "gift": {"body": "<g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\"><path d=\"M12 7v14m8-10v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-8m3.5-4a1 1 0 0 1 0-5A4.8 8 0 0 1 12 7a4.8 8 0 0 1 4.5-5a1 1 0 0 1 0 5\"/><rect width=\"18\" height=\"4\" x=\"3\" y=\"7\" rx=\"1\"/><\/g>"}, "globe": {"body": "<g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\"><circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"M12 2a14.5 14.5 0 0 0 0 20a14.5 14.5 0 0 0 0-20M2 12h20\"/><\/g>"}, "hard-drive": {"body": "<path fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M10 16h.01m-7.798-4.423a2 2 0 0 0-.212.896V18a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-5.527a2 2 0 0 0-.212-.896L18.55 5.11A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11zm19.734.436H2.054M6 16h.01\"/>"}, "image": {"body": "<g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\"><rect width=\"18\" height=\"18\" x=\"3\" y=\"3\" rx=\"2\" ry=\"2\"/><circle cx=\"9\" cy=\"9\" r=\"2\"/><path d=\"m21 15l-3.086-3.086a2 2 0 0 0-2.828 0L6 21\"/><\/g>"}, "info": {"body": "<g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\"><circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"M12 16v-4m0-4h.01\"/><\/g>"}, "link": {"body": "<path fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"m11 6l1.5-1.5a5 5 0 0 1 8.415 3.51A5 5 0 0 1 19.5 11.5L18 13m-5 5l-1.5 1.5a5 5 0 0 1-8.415-3.51A5 5 0 0 1 4.5 12.5L6 11m3 4l6-6\"/>"}, "list-music": {"body": "<g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\"><path d=\"M16 5H3m8 7H3m8 7H3m18-3V5\"/><circle cx=\"18\" cy=\"16\" r=\"3\"/><\/g>"}, "menu": {"body": "<path fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M4 5h16M4 12h16M4 19h16\"/>"}, "minus": {"body": "<path fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M5 12h14\"/>"}, "monitor": {"body": "<g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\"><rect width=\"20\" height=\"14\" x=\"2\" y=\"3\" rx=\"2\"/><path d=\"M8 21h8m-4-4v4\"/><\/g>"}, "monitor-smartphone": {"body": "<g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\"><path d=\"M10 14v4m8-13a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h7m-4 4h4\"/><rect width=\"7\" height=\"12\" x=\"15\" y=\"9\" rx=\"2\"/><\/g>"}, "mouse-pointer-click": {"body": "<path fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M14 4.1L12 6M5.1 8l-2.9-.8M6 12l-1.9 2M7.2 2.2L8 5.1m1.037 4.59a.498.498 0 0 1 .653-.653l11 4.5a.5.5 0 0 1-.074.949l-4.349 1.041a1 1 0 0 0-.74.739l-1.04 4.35a.5.5 0 0 1-.95.074z\"/>"}, "music": {"body": "<g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\"><path d=\"M9 18V5l12-2v13\"/><circle cx=\"6\" cy=\"18\" r=\"3\"/><circle cx=\"18\" cy=\"16\" r=\"3\"/><\/g>", "hidden": true}, "package": {"body": "<g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\"><path d=\"M11 21.73a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73zm1 .27V12\"/><path d=\"M3.29 7L12 12l8.71-5M7.5 4.27l9 5.15\"/><\/g>"}, "pause": {"body": "<g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\"><rect width=\"5\" height=\"18\" x=\"14\" y=\"3\" rx=\"1\"/><rect width=\"5\" height=\"18\" x=\"5\" y=\"3\" rx=\"1\"/><\/g>"}, "play": {"body": "<path fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z\"/>"}, "plus": {"body": "<path fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M5 12h14m-7-7v14\"/>"}, "refresh-cw": {"body": "<g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\"><path d=\"M3 12a9 9 0 0 1 9-9a9.75 9.75 0 0 1 6.74 2.74L21 8\"/><path d=\"M21 3v5h-5m5 4a9 9 0 0 1-9 9a9.75 9.75 0 0 1-6.74-2.74L3 16\"/><path d=\"M8 16H3v5\"/><\/g>"}, "repeat": {"body": "<g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\"><path d=\"m17 2l4 4l-4 4\"/><path d=\"M3 11v-1a4 4 0 0 1 4-4h14M7 22l-4-4l4-4\"/><path d=\"M21 13v1a4 4 0 0 1-4 4H3\"/><\/g>"}, "rotate-cw": {"body": "<g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\"><path d=\"M21 12a9 9 0 1 1-9-9c2.52 0 4.93 1 6.74 2.74L21 8\"/><path d=\"M21 3v5h-5\"/><\/g>"}, "search": {"body": "<g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\"><path d=\"m21 21l-4.34-4.34\"/><circle cx=\"11\" cy=\"11\" r=\"8\"/><\/g>"}, "settings": {"body": "<g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\"><path d=\"M9.671 4.136a2.34 2.34 0 0 1 4.659 0a2.34 2.34 0 0 0 3.319 1.915a2.34 2.34 0 0 1 2.33 4.033a2.34 2.34 0 0 0 0 3.831a2.34 2.34 0 0 1-2.33 4.033a2.34 2.34 0 0 0-3.319 1.915a2.34 2.34 0 0 1-4.659 0a2.34 2.34 0 0 0-3.32-1.915a2.34 2.34 0 0 1-2.33-4.033a2.34 2.34 0 0 0 0-3.831A2.34 2.34 0 0 1 6.35 6.051a2.34 2.34 0 0 0 3.319-1.915\"/><circle cx=\"12\" cy=\"12\" r=\"3\"/><\/g>"}, "share": {"body": "<path fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M12 2v13m4-9l-4-4l-4 4m-4 6v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8\"/>"}, "share-2": {"body": "<g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\"><circle cx=\"18\" cy=\"5\" r=\"3\"/><circle cx=\"6\" cy=\"12\" r=\"3\"/><circle cx=\"18\" cy=\"19\" r=\"3\"/><path d=\"m8.59 13.51l6.83 3.98m-.01-10.98l-6.82 3.98\"/><\/g>"}, "shield-check": {"body": "<g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\"><path d=\"M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z\"/><path d=\"m9 12l2 2l4-4\"/><\/g>"}, "shuffle": {"body": "<g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\"><path d=\"m18 14l4 4l-4 4m0-20l4 4l-4 4\"/><path d=\"M2 18h1.973a4 4 0 0 0 3.3-1.7l5.454-8.6a4 4 0 0 1 3.3-1.7H22M2 6h1.972a4 4 0 0 1 3.6 2.2M22 18h-6.041a4 4 0 0 1-3.3-1.8l-.359-.45\"/><\/g>"}, "skip-back": {"body": "<path fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M17.971 4.285A2 2 0 0 1 21 6v12a2 2 0 0 1-3.029 1.715l-9.997-5.998a2 2 0 0 1-.003-3.432zM3 20V4\"/>"}, "skip-forward": {"body": "<path fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M21 4v16M6.029 4.285A2 2 0 0 0 3 6v12a2 2 0 0 0 3.029 1.715l9.997-5.998a2 2 0 0 0 .003-3.432z\"/>"}, "smartphone": {"body": "<g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\"><rect width=\"12\" height=\"20\" x=\"6\" y=\"2\" rx=\"2\" ry=\"2\"/><path d=\"M12 18h.01\"/><\/g>"}, "sparkles": {"body": "<g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\"><path d=\"M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594zM20 2v4m2-2h-4\"/><circle cx=\"4\" cy=\"20\" r=\"2\"/><\/g>"}, "square": {"body": "<rect width=\"18\" height=\"18\" x=\"3\" y=\"3\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" rx=\"2\"/>"}, "tags": {"body": "<g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\"><path d=\"M13.172 2a2 2 0 0 1 1.414.586l6.71 6.71a2.4 2.4 0 0 1 0 3.408l-4.592 4.592a2.4 2.4 0 0 1-3.408 0l-6.71-6.71A2 2 0 0 1 6 9.172V3a1 1 0 0 1 1-1zM2 7v6.172a2 2 0 0 0 .586 1.414l6.71 6.71a2.4 2.4 0 0 0 3.191.193\"/><circle cx=\"10.5\" cy=\"6.5\" r=\".5\" fill=\"currentColor\"/><\/g>"}, "usb": {"body": "<g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\"><circle cx=\"10\" cy=\"7\" r=\"1\"/><circle cx=\"4\" cy=\"20\" r=\"1\"/><path d=\"M4.7 19.3L19 5m2-2l-3 1l2 2ZM9.26 7.68L5 12l2 5m3-3l5 2l3.5-3.5\"/><path d=\"m18 12l1-1l1 1l-1 1Z\"/><\/g>"}, "volume-2": {"body": "<path fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298zM16 9a5 5 0 0 1 0 6m3.364 3.364a9 9 0 0 0 0-12.728\"/>"}, "wand-sparkles": {"body": "<path fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"m21.64 3.64l-1.28-1.28a1.21 1.21 0 0 0-1.72 0L2.36 18.64a1.21 1.21 0 0 0 0 1.72l1.28 1.28a1.2 1.2 0 0 0 1.72 0L21.64 5.36a1.2 1.2 0 0 0 0-1.72M14 7l3 3M5 6v4m14 4v4M10 2v2M7 8H3m18 8h-4M11 3H9\"/>"}, "wifi": {"body": "<path fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M12 20h.01M2 8.82a15 15 0 0 1 20 0M5 12.859a10 10 0 0 1 14 0m-10.5 3.57a5 5 0 0 1 7 0\"/>"}, "x": {"body": "<path fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M18 6L6 18M6 6l12 12\"/>"}, "zap": {"body": "<path fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M15.914 4a1.5 1.5 0 0 0-2.474-1.561l-9 9A1.5 1.5 0 0 0 5.5 14h4.002a.5.5 0 0 1 .471.666L8.086 20a1.5 1.5 0 0 0 2.475 1.56l9-9A1.5 1.5 0 0 0 18.5 10h-3.997a.5.5 0 0 1-.472-.667z\"/>"}}, "lastModified": 1796626346, "prefix": "lucide", "width": 24});</script>
+<script>customElements.get('iconify-icon').addCollection({"aliases": {}, "height": 24, "icons": {"app-window": {"body": "<g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\"><rect width=\"20\" height=\"16\" x=\"2\" y=\"4\" rx=\"2\"/><path d=\"M14 4v4m4-4v4M2 8h20\"/><\/g>"}, "arrow-left": {"body": "<path fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"m12 19l-7-7l7-7m7 7H5\"/>"}, "arrow-right": {"body": "<path fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M5 12h14m-7-7l7 7l-7 7\"/>"}, "audio-lines": {"body": "<path fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M2 10v3m4-7v11m4-14v18m4-13v7m4-10v13m4-8v3\"/>"}, "battery-medium": {"body": "<g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\"><path d=\"M10 14v-4m12 4v-4M6 14v-4\"/><rect width=\"16\" height=\"12\" x=\"2\" y=\"6\" rx=\"2\"/><\/g>"}, "book-open": {"body": "<path fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M12 5v16m8.001-2A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2a5 5 0 0 1 4-2z\"/>"}, "check": {"body": "<path fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M20 6L9 17l-5-5\"/>"}, "clipboard-list": {"body": "<g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\"><rect width=\"8\" height=\"4\" x=\"8\" y=\"2\" rx=\"1\" ry=\"1\"/><path d=\"M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2m4 7h4m-4 5h4m-8-5h.01M8 16h.01\"/><\/g>"}, "clock": {"body": "<g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\"><circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"M12 6v6l4 2\"/><\/g>"}, "cloud-off": {"body": "<path fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M10.94 5.274A7 7 0 0 1 15.71 10h1.79a4.5 4.5 0 0 1 4.222 6.057m-2.926 2.753A4.5 4.5 0 0 1 17.5 19H9A7 7 0 0 1 5.79 5.78M2 2l20 20\"/>"}, "download": {"body": "<g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\"><path d=\"M12 15V3m9 12v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4\"/><path d=\"m7 10l5 5l5-5\"/><\/g>"}, "folder-open": {"body": "<path fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"m6 14l1.5-2.9A2 2 0 0 1 9.24 10H20a2 2 0 0 1 1.94 2.5l-1.54 6a2 2 0 0 1-1.95 1.5H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H18a2 2 0 0 1 2 2v2\"/>"}, "folder-plus": {"body": "<path fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M12 10v6m-3-3h6m5 7a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z\"/>"}, "gift": {"body": "<g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\"><path d=\"M12 7v14m8-10v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-8m3.5-4a1 1 0 0 1 0-5A4.8 8 0 0 1 12 7a4.8 8 0 0 1 4.5-5a1 1 0 0 1 0 5\"/><rect width=\"18\" height=\"4\" x=\"3\" y=\"7\" rx=\"1\"/><\/g>"}, "globe": {"body": "<g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\"><circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"M12 2a14.5 14.5 0 0 0 0 20a14.5 14.5 0 0 0 0-20M2 12h20\"/><\/g>"}, "hard-drive": {"body": "<path fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M10 16h.01m-7.798-4.423a2 2 0 0 0-.212.896V18a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-5.527a2 2 0 0 0-.212-.896L18.55 5.11A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11zm19.734.436H2.054M6 16h.01\"/>"}, "image": {"body": "<g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\"><rect width=\"18\" height=\"18\" x=\"3\" y=\"3\" rx=\"2\" ry=\"2\"/><circle cx=\"9\" cy=\"9\" r=\"2\"/><path d=\"m21 15l-3.086-3.086a2 2 0 0 0-2.828 0L6 21\"/><\/g>"}, "info": {"body": "<g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\"><circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"M12 16v-4m0-4h.01\"/><\/g>"}, "link": {"body": "<path fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"m11 6l1.5-1.5a5 5 0 0 1 8.415 3.51A5 5 0 0 1 19.5 11.5L18 13m-5 5l-1.5 1.5a5 5 0 0 1-8.415-3.51A5 5 0 0 1 4.5 12.5L6 11m3 4l6-6\"/>"}, "list-music": {"body": "<g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\"><path d=\"M16 5H3m8 7H3m8 7H3m18-3V5\"/><circle cx=\"18\" cy=\"16\" r=\"3\"/><\/g>"}, "menu": {"body": "<path fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M4 5h16M4 12h16M4 19h16\"/>"}, "minus": {"body": "<path fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M5 12h14\"/>"}, "monitor": {"body": "<g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\"><rect width=\"20\" height=\"14\" x=\"2\" y=\"3\" rx=\"2\"/><path d=\"M8 21h8m-4-4v4\"/><\/g>"}, "monitor-smartphone": {"body": "<g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\"><path d=\"M10 14v4m8-13a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h7m-4 4h4\"/><rect width=\"7\" height=\"12\" x=\"15\" y=\"9\" rx=\"2\"/><\/g>"}, "mouse-pointer-click": {"body": "<path fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M14 4.1L12 6M5.1 8l-2.9-.8M6 12l-1.9 2M7.2 2.2L8 5.1m1.037 4.59a.498.498 0 0 1 .653-.653l11 4.5a.5.5 0 0 1-.074.949l-4.349 1.041a1 1 0 0 0-.74.739l-1.04 4.35a.5.5 0 0 1-.95.074z\"/>"}, "music": {"body": "<g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\"><path d=\"M9 18V5l12-2v13\"/><circle cx=\"6\" cy=\"18\" r=\"3\"/><circle cx=\"18\" cy=\"16\" r=\"3\"/><\/g>", "hidden": true}, "package": {"body": "<g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\"><path d=\"M11 21.73a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73zm1 .27V12\"/><path d=\"M3.29 7L12 12l8.71-5M7.5 4.27l9 5.15\"/><\/g>"}, "pause": {"body": "<g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\"><rect width=\"5\" height=\"18\" x=\"14\" y=\"3\" rx=\"1\"/><rect width=\"5\" height=\"18\" x=\"5\" y=\"3\" rx=\"1\"/><\/g>"}, "play": {"body": "<path fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z\"/>"}, "plus": {"body": "<path fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M5 12h14m-7-7v14\"/>"}, "qr-code": {"body": "<g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\"><rect width=\"5\" height=\"5\" x=\"3\" y=\"3\" rx=\"1\"/><rect width=\"5\" height=\"5\" x=\"16\" y=\"3\" rx=\"1\"/><rect width=\"5\" height=\"5\" x=\"3\" y=\"16\" rx=\"1\"/><path d=\"M21 16h-3a2 2 0 0 0-2 2v3m5 0v.01M12 7v3a2 2 0 0 1-2 2H7m-4 0h.01M12 3h.01M12 16v.01M16 12h1m4 0v.01M12 21v-1\"/><\/g>"}, "refresh-cw": {"body": "<g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\"><path d=\"M3 12a9 9 0 0 1 9-9a9.75 9.75 0 0 1 6.74 2.74L21 8\"/><path d=\"M21 3v5h-5m5 4a9 9 0 0 1-9 9a9.75 9.75 0 0 1-6.74-2.74L3 16\"/><path d=\"M8 16H3v5\"/><\/g>"}, "repeat": {"body": "<g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\"><path d=\"m17 2l4 4l-4 4\"/><path d=\"M3 11v-1a4 4 0 0 1 4-4h14M7 22l-4-4l4-4\"/><path d=\"M21 13v1a4 4 0 0 1-4 4H3\"/><\/g>"}, "rotate-cw": {"body": "<g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\"><path d=\"M21 12a9 9 0 1 1-9-9c2.52 0 4.93 1 6.74 2.74L21 8\"/><path d=\"M21 3v5h-5\"/><\/g>"}, "search": {"body": "<g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\"><path d=\"m21 21l-4.34-4.34\"/><circle cx=\"11\" cy=\"11\" r=\"8\"/><\/g>"}, "settings": {"body": "<g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\"><path d=\"M9.671 4.136a2.34 2.34 0 0 1 4.659 0a2.34 2.34 0 0 0 3.319 1.915a2.34 2.34 0 0 1 2.33 4.033a2.34 2.34 0 0 0 0 3.831a2.34 2.34 0 0 1-2.33 4.033a2.34 2.34 0 0 0-3.319 1.915a2.34 2.34 0 0 1-4.659 0a2.34 2.34 0 0 0-3.32-1.915a2.34 2.34 0 0 1-2.33-4.033a2.34 2.34 0 0 0 0-3.831A2.34 2.34 0 0 1 6.35 6.051a2.34 2.34 0 0 0 3.319-1.915\"/><circle cx=\"12\" cy=\"12\" r=\"3\"/><\/g>"}, "share": {"body": "<path fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M12 2v13m4-9l-4-4l-4 4m-4 6v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8\"/>"}, "share-2": {"body": "<g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\"><circle cx=\"18\" cy=\"5\" r=\"3\"/><circle cx=\"6\" cy=\"12\" r=\"3\"/><circle cx=\"18\" cy=\"19\" r=\"3\"/><path d=\"m8.59 13.51l6.83 3.98m-.01-10.98l-6.82 3.98\"/><\/g>"}, "shield-check": {"body": "<g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\"><path d=\"M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z\"/><path d=\"m9 12l2 2l4-4\"/><\/g>"}, "shuffle": {"body": "<g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\"><path d=\"m18 14l4 4l-4 4m0-20l4 4l-4 4\"/><path d=\"M2 18h1.973a4 4 0 0 0 3.3-1.7l5.454-8.6a4 4 0 0 1 3.3-1.7H22M2 6h1.972a4 4 0 0 1 3.6 2.2M22 18h-6.041a4 4 0 0 1-3.3-1.8l-.359-.45\"/><\/g>"}, "skip-back": {"body": "<path fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M17.971 4.285A2 2 0 0 1 21 6v12a2 2 0 0 1-3.029 1.715l-9.997-5.998a2 2 0 0 1-.003-3.432zM3 20V4\"/>"}, "skip-forward": {"body": "<path fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M21 4v16M6.029 4.285A2 2 0 0 0 3 6v12a2 2 0 0 0 3.029 1.715l9.997-5.998a2 2 0 0 0 .003-3.432z\"/>"}, "smartphone": {"body": "<g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\"><rect width=\"12\" height=\"20\" x=\"6\" y=\"2\" rx=\"2\" ry=\"2\"/><path d=\"M12 18h.01\"/><\/g>"}, "sparkles": {"body": "<g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\"><path d=\"M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594zM20 2v4m2-2h-4\"/><circle cx=\"4\" cy=\"20\" r=\"2\"/><\/g>"}, "square": {"body": "<rect width=\"18\" height=\"18\" x=\"3\" y=\"3\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" rx=\"2\"/>"}, "tags": {"body": "<g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\"><path d=\"M13.172 2a2 2 0 0 1 1.414.586l6.71 6.71a2.4 2.4 0 0 1 0 3.408l-4.592 4.592a2.4 2.4 0 0 1-3.408 0l-6.71-6.71A2 2 0 0 1 6 9.172V3a1 1 0 0 1 1-1zM2 7v6.172a2 2 0 0 0 .586 1.414l6.71 6.71a2.4 2.4 0 0 0 3.191.193\"/><circle cx=\"10.5\" cy=\"6.5\" r=\".5\" fill=\"currentColor\"/><\/g>"}, "usb": {"body": "<g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\"><circle cx=\"10\" cy=\"7\" r=\"1\"/><circle cx=\"4\" cy=\"20\" r=\"1\"/><path d=\"M4.7 19.3L19 5m2-2l-3 1l2 2ZM9.26 7.68L5 12l2 5m3-3l5 2l3.5-3.5\"/><path d=\"m18 12l1-1l1 1l-1 1Z\"/><\/g>"}, "volume-2": {"body": "<path fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298zM16 9a5 5 0 0 1 0 6m3.364 3.364a9 9 0 0 0 0-12.728\"/>"}, "wand-sparkles": {"body": "<path fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"m21.64 3.64l-1.28-1.28a1.21 1.21 0 0 0-1.72 0L2.36 18.64a1.21 1.21 0 0 0 0 1.72l1.28 1.28a1.2 1.2 0 0 0 1.72 0L21.64 5.36a1.2 1.2 0 0 0 0-1.72M14 7l3 3M5 6v4m14 4v4M10 2v2M7 8H3m18 8h-4M11 3H9\"/>"}, "wifi": {"body": "<path fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M12 20h.01M2 8.82a15 15 0 0 1 20 0M5 12.859a10 10 0 0 1 14 0m-10.5 3.57a5 5 0 0 1 7 0\"/>"}, "x": {"body": "<path fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M18 6L6 18M6 6l12 12\"/>"}}, "lastModified": 1797922829, "prefix": "lucide", "width": 24});</script>
 <script>const COPERTINE = {"asphalt-bloom": ["copertine/asphalt-bloom.webp", "#d46454", "#d46454", "#d46454"], "glass-harbor": ["copertine/glass-harbor.webp", "#5474d4", "#5474d4", "#5474d4"], "green-line": ["copertine/green-line.webp", "#e0bc85", "#e0bc85", "#e0bc85"], "hyperdrive": ["copertine/hyperdrive.webp", "#42cbe6", "#c552d6", "#42cbe6"], "luci-di-marea": ["copertine/luci-di-marea.webp", "#923cec", "#e840c8", "#923cec"], "mix-01": ["copertine/mix-01.webp", "#9035f3", "#3b91ed", "#9035f3"], "mix-02": ["copertine/mix-02.webp", "#e93fa1", "#37caf1", "#e93fa1"], "mix-03": ["copertine/mix-03.webp", "#f4a671", "#5cd6de", "#5cd6de"], "mix-04": ["copertine/mix-04.webp", "#434fe5", "#9254d4", "#434fe5"], "mix-05": ["copertine/mix-05.webp", "#d45a54", "#d45a54", "#d45a54"], "mix-06": ["copertine/mix-06.webp", "#e58a43", "#e58a43", "#e58a43"], "mix-07": ["copertine/mix-07.webp", "#5491d4", "#5491d4", "#5491d4"], "mix-08": ["copertine/mix-08.webp", "#d47254", "#d47254", "#d47254"], "mix-09": ["copertine/mix-09.webp", "#e0c885", "#e0c885", "#e0c885"], "mix-10": ["copertine/mix-10.webp", "#6eaaf7", "#6eaaf7", "#6eaaf7"], "mix-11": ["copertine/mix-11.webp", "#eb3f3d", "#eb3f3d", "#eb3f3d"], "mix-12": ["copertine/mix-12.webp", "#e78d76", "#de7bc4", "#e78d76"], "mix-13": ["copertine/mix-13.webp", "#54bad4", "#54bad4", "#54bad4"], "mix-14": ["copertine/mix-14.webp"], "mix-15": ["copertine/mix-15.webp", "#2b8dfd", "#2b8dfd", "#2b8dfd"], "mix-16": ["copertine/mix-16.webp", "#f4344a", "#3062f8", "#3062f8"], "mix-17": ["copertine/mix-17.webp", "#ddac6b", "#ddac6b", "#ddac6b"], "mix-18": ["copertine/mix-18.webp", "#ee8839", "#ee8839", "#ee8839"], "mix-19": ["copertine/mix-19.webp", "#e0be85", "#e94c3e", "#e94c3e"], "mix-20": ["copertine/mix-20.webp", "#de4a96", "#47c3e0", "#47c3e0"], "mix-21": ["copertine/mix-21.webp", "#d48b54", "#d48b54", "#d48b54"], "mix-22": ["copertine/mix-22.webp", "#d46c54", "#d46c54", "#d46c54"], "mix-23": ["copertine/mix-23.webp", "#e88540", "#45c8e3", "#e88540"], "mix-24": ["copertine/mix-24.webp", "#d49f54", "#d49f54", "#d49f54"], "mix-25": ["copertine/mix-25.webp", "#9154d4", "#9154d4", "#9154d4"], "mix-26": ["copertine/mix-26.webp", "#dbb84d", "#54d4c7", "#dbb84d"], "mix-27": ["copertine/mix-27.webp", "#35c0f3", "#35c0f3", "#35c0f3"], "notturno": ["copertine/notturno.webp", "#deba64", "#d66051", "#d66051"], "overclock": ["copertine/overclock.webp", "#8934f3", "#8934f3", "#8934f3"], "paper-planets": ["copertine/paper-planets.webp", "#d48d54", "#d48d54", "#d48d54"], "sakura-signal": ["copertine/sakura-signal.webp", "#54b7d4", "#eb967a", "#eb967a"]};</script>
-<script>document.documentElement.classList.replace('no-js', 'js');</script>
+<script>
+  // dispositivo di chi guarda: decide quale download va in evidenza (prova: ?d=android, ?d=windows, ?d=altro)
+  (() => { const h = document.documentElement, u = navigator.userAgent, q = new URLSearchParams(location.search).get('d');
+    h.classList.replace('no-js', 'js');
+    h.dataset.dev = q === 'android' || q === 'altro' ? q : q === 'windows' ? 'win' : /Android/i.test(u) ? 'android' : /Windows/i.test(u) ? 'win' : 'altro'; })();
+</script>
 <style>
   :root {
     --bg: #0b1020; --bg2: #0f1529; --panel: #131a31; --panel2: #18203b;
@@ -97,7 +102,10 @@
   .meta span { display: inline-flex; align-items: center; gap: 6px; }
   .other { margin: 22px auto 0; max-width: 520px; padding: 14px 16px; border-radius: 16px; text-align: left; display: flex; gap: 12px; align-items: flex-start; font-size: 14.5px;
            background: rgb(246 139 31 / .1); border: 1px solid rgb(246 139 31 / .35); color: #fbd5a8; }
-  .other[hidden] { display: none; }
+  html:not([data-dev="android"]) .on-android, html:not([data-dev="altro"]) .on-altro, html[data-dev="android"] .on-win, html[data-dev="altro"] .on-win, html[data-dev="android"] .not-android { display: none !important; }
+  .also { margin: 18px auto 0; max-width: 520px; color: var(--muted); font-size: 15px; }
+  .also a, .linkbtn { color: var(--primary); font: inherit; font-weight: 500; text-decoration: none; background: none; border: 0; padding: 0; cursor: pointer; }
+  .also a:hover, .linkbtn:hover { text-decoration: underline; }
   .other > iconify-icon { font-size: 20px; color: var(--orange); flex: none; margin-top: 2px; }
   .other .btn { margin-top: 10px; }
 
@@ -238,6 +246,49 @@
   .v2-more a { color: var(--primary); text-decoration: none; font-weight: 500; }
   .v2-more a:hover { text-decoration: underline; }
 
+  /* ---------- due versioni: telefono e PC ---------- */
+  .vers { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; max-width: 980px; margin: 0 auto; }
+  .ver { position: relative; display: flex; flex-direction: column; padding: 28px 28px 26px; border-radius: var(--r); overflow: hidden;
+         background: linear-gradient(180deg, rgb(255 255 255 / .045), rgb(255 255 255 / .015)); border: 1px solid var(--line); }
+  .ver::before { content: ""; position: absolute; width: 220px; height: 220px; right: -90px; top: -90px; border-radius: 50%; background: var(--c); opacity: .16; filter: blur(40px); }
+  .ver.pc { border-color: var(--line2); }
+  .ver-h { display: flex; align-items: center; gap: 14px; margin-bottom: 6px; }
+  .ver-h .ic { width: 46px; height: 46px; flex: none; border-radius: 13px; display: grid; place-items: center; font-size: 23px; color: var(--c);
+               background: color-mix(in oklab, var(--c) 16%, transparent); box-shadow: inset 0 0 0 1px color-mix(in oklab, var(--c) 35%, transparent); }
+  .ver h3 { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; font-size: 22px; font-weight: 600; margin: 0; }
+  .ver h3 .pill { margin: 0; vertical-align: 0; font-family: Inter, sans-serif; letter-spacing: 0; }
+  .ver-sub { margin: 10px 0 0; color: var(--muted); font-size: 15.5px; }
+  .ver .ticks { margin: 18px 0 24px; gap: 10px; font-size: 15.5px; }
+  .ver .ticks iconify-icon { color: var(--c); }
+  .ver .btn { margin-top: auto; align-self: flex-start; }
+  .vers-join { display: flex; align-items: center; justify-content: center; gap: 12px; max-width: 980px; margin: 20px auto 0; padding: 16px 20px; border-radius: 14px;
+               background: rgb(255 255 255 / .03); border: 1px solid var(--line); font-weight: 500; font-size: 15px; text-align: left; }
+  .vers-join iconify-icon { font-size: 22px; color: var(--primary); flex: none; }
+
+  /* ---------- finestra del codice QR ---------- */
+  dialog.qrdlg { width: min(430px, calc(100vw - 32px)); padding: 28px; border-radius: 22px; border: 1px solid var(--line2); background: var(--panel); color: var(--text);
+                 box-shadow: 0 40px 100px -20px rgb(0 0 0 / .9); text-align: center; }
+  dialog.qrdlg::backdrop { background: rgb(5 8 18 / .7); backdrop-filter: blur(6px); }
+  .qrdlg h3 { font-size: 21px; font-weight: 600; margin: 0 0 6px; }
+  .qrdlg p { margin: 0; color: var(--muted); font-size: 15px; }
+  .qrdlg img { width: 208px; height: 208px; margin: 20px auto; border-radius: 14px; }
+  .qrdlg ol { margin: 0 0 20px; padding: 0 0 0 20px; text-align: left; color: var(--muted); font-size: 14.5px; display: grid; gap: 4px; }
+  .qrdlg .row { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
+  .qr .code.real { display: block; padding: 0; overflow: hidden; }
+  .qr .code.real img { width: 100%; height: 100%; }
+
+  /* ---------- guida: due percorsi ---------- */
+  .guides { display: flex; flex-direction: column; }
+  html[data-dev="android"] .g-and { order: -1; }
+  .ver.pc { order: -1; } html[data-dev="android"] .ver.pc { order: 0; }
+  html[data-dev="android"] main { display: flex; flex-direction: column; } html[data-dev="android"] main > * { min-width: 0; }
+  html[data-dev="android"] .hero { order: -3; } html[data-dev="android"] #versioni { order: -2; } html[data-dev="android"] #android { order: -1; }
+  .gtitle { display: flex; align-items: center; gap: 12px; max-width: 1020px; margin: 34px auto 6px; font-size: 15px; font-weight: 600; color: var(--muted); font-family: Inter, sans-serif; letter-spacing: 0; }
+  .gtitle iconify-icon { font-size: 20px; color: var(--primary); }
+  .gtitle::after { content: ""; flex: 1; height: 1px; background: var(--line); }
+  .guides > div:first-child .gtitle, html[data-dev="android"] .g-and .gtitle { margin-top: 0; }
+  html[data-dev="android"] .g-win .gtitle { margin-top: 34px; }
+
   /* ---------- browser o app: la stessa finestra nelle due forme, scelte con il selettore ---------- */
   .modi { max-width: 880px; margin: 0 auto; }
   .modi-pick { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 12px 16px; margin-bottom: 30px; font-weight: 500; color: var(--muted); }
@@ -347,6 +398,16 @@
   .ticks { list-style: none; padding: 0; margin: 22px 0 0; display: grid; gap: 12px; }
   .ticks li { display: flex; gap: 12px; align-items: flex-start; }
   .ticks iconify-icon { color: var(--primary); font-size: 20px; margin-top: 2px; flex: none; }
+  .andshots { position: relative; display: grid; place-items: center; min-height: 560px; }
+  .andshots::before { content: ""; position: absolute; width: min(460px, 100%); aspect-ratio: 1; border-radius: 50%;
+                   background: radial-gradient(circle, rgb(167 139 250 / .35), rgb(76 195 250 / .12) 50%, transparent 70%); filter: blur(10px); }
+  .andshot { position: absolute; margin: 0; width: 250px; padding: 9px; border-radius: 38px; background: #05070d; box-shadow: 0 0 0 2px #2a3150, 0 40px 80px -20px rgb(0 0 0 / .9); }
+  .andshot img { display: block; width: 100%; height: auto; border-radius: 29px; }
+  .andshot.s-c { z-index: 2; }
+  .andreal { display: block; width: 100%; max-width: 300px; height: auto; border-radius: 18px; box-shadow: 0 0 0 1px var(--line2), 0 18px 40px -14px rgb(0 0 0 / .8); }
+  .andshots.hero-shots { margin-top: 34px; } .winlabel { margin-top: 56px; text-align: center; } .winlabel + .shot { margin-top: 18px; }
+  .andshot.s-l { transform: translateX(-132px) rotate(-5deg) scale(.84); filter: brightness(.82); }
+  .andshot.s-r { transform: translateX(132px) rotate(5deg) scale(.84); filter: brightness(.82); }
   .phone-stage { position: relative; display: grid; place-items: center; min-height: 520px; }
   .phone-stage::before { content: ""; position: absolute; width: min(420px, 100%); aspect-ratio: 1; border-radius: 50%;
                          background: radial-gradient(circle, rgb(167 139 250 / .35), rgb(76 195 250 / .12) 50%, transparent 70%); filter: blur(10px); }
@@ -509,10 +570,14 @@
     .top .bar { gap: 12px; } .top nav { gap: 0; } .top nav a { padding: 8px 9px; font-size: 14px; }
   }
   @media (max-width: 980px) {
-    .top nav a:nth-child(n+6) { display: none; }
+    .top nav a:nth-child(n+5) { display: none; }
     .features { grid-template-columns: repeat(2, 1fr); }
     .strip { grid-template-columns: repeat(2, 1fr); }
     .duo { grid-template-columns: 1fr; gap: 30px; }
+    .andshots { display: flex; gap: 14px; min-height: 0; overflow-x: auto; scroll-snap-type: x mandatory; margin: 0 -20px; padding: 6px 20px 26px; scrollbar-width: none; }
+    .andshots::before { display: none; }
+    .andshot, .andshot.s-l, .andshot.s-r { position: static; flex: none; width: 236px; transform: none; filter: none; scroll-snap-align: center; box-shadow: 0 0 0 2px #2a3150; }
+    .andshot.s-c { order: -1; }
     .duo .txt { text-align: center; order: -1; } .duo h2 { text-align: center; }
     .queue { margin-left: 0; } .ticks { max-width: 440px; margin-inline: auto; text-align: left; }
     .step { grid-template-columns: 56px 1fr; } .step .ill { grid-column: 2; }
@@ -527,6 +592,7 @@
     .banner h4 { font-size: 22px; }
     .player { padding: 0 14px; gap: 10px; } .player .opt2, .prog span:not(.t) { display: none; } .nowzone { width: 150px; }
     .news { grid-template-columns: 1fr; }
+    .vers { grid-template-columns: 1fr; } .ver { padding: 24px 22px; } .ver .btn { align-self: stretch; justify-content: center; }
     .modi-facts { grid-template-columns: 1fr; }
     .mwin { font-size: 12px; }
     .mnav span:not(.on), .mico, .mrows .g, .mplay .song small { display: none; }
@@ -567,15 +633,18 @@
   <div class="bar">
     <a class="logo" href="#"><img src="icona.png" alt=""><span class="brand">Spoop<span class="ify">ify</span></span></a>
     <nav aria-label="Sezioni">
+      <a href="#versioni">Versioni</a>
       <a href="#v2">Novità 2.0</a>
       <a href="#finestra">Browser o app</a>
       <a href="#funzioni">Funzioni</a>
-      <a href="#cerca">Download</a>
+      <a href="#cerca">Nuovi brani</a>
       <a href="#android">Android</a>
       <a href="#guida">Guida rapida</a>
       <a href="#domande">Domande</a>
     </nav>
-    <a class="btn btn-primary btn-sm js-dl" href="https://github.com/Daxterminator/Spoopify_Releases/releases/latest/download/Spoopify-Setup.exe">
+    <a class="btn btn-primary btn-sm js-dl on-win" href="https://github.com/Daxterminator/Spoopify_Releases/releases/latest/download/Spoopify-Setup.exe">
+      <iconify-icon icon="lucide:download"></iconify-icon>Scarica</a>
+    <a class="btn btn-primary btn-sm on-android" href="https://github.com/Daxterminator/Spoopify_Releases/releases/latest/download/Spoopify.apk">
       <iconify-icon icon="lucide:download"></iconify-icon>Scarica</a>
   </div>
 </header>
@@ -587,24 +656,38 @@
       <div class="hero-copy">
         <img class="hero-icon" src="icona.png" alt="Spoopify">
         <div><a class="v2-chip" href="#v2"><b>2.0</b>Novità della versione 2.0<iconify-icon icon="lucide:arrow-right"></iconify-icon></a></div>
-        <div class="eyebrow">Libreria musicale per Windows</div>
+        <div class="eyebrow">Libreria musicale per Windows e Android</div>
         <h1>Tutta la musica,<br><span class="grad">in un'unica libreria.</span></h1>
-        <p class="lead">Ricerca e download in MP3, tag e copertine automatici, playlist e sincronizzazione con il telefono. Gratuito, senza account e senza pubblicità.</p>
+        <p class="lead">Tag e copertine automatici, playlist, ascolto offline e sincronizzazione tra PC e telefono. Gratuito, senza account e senza pubblicità.</p>
         <div class="cta">
-          <a class="btn btn-primary js-dl" href="https://github.com/Daxterminator/Spoopify_Releases/releases/latest/download/Spoopify-Setup.exe">
+          <a class="btn btn-primary js-dl on-win" href="https://github.com/Daxterminator/Spoopify_Releases/releases/latest/download/Spoopify-Setup.exe">
             <iconify-icon icon="lucide:download"></iconify-icon>Scarica per Windows</a>
+          <button class="btn btn-ghost on-win js-qr" type="button"><iconify-icon icon="lucide:smartphone"></iconify-icon>Anche per Android</button>
+          <a class="btn btn-primary on-android" href="https://github.com/Daxterminator/Spoopify_Releases/releases/latest/download/Spoopify.apk">
+            <iconify-icon icon="lucide:download"></iconify-icon>Scarica per Android</a>
           <a class="btn btn-ghost" href="#guida"><iconify-icon icon="lucide:book-open"></iconify-icon>Guida rapida</a>
         </div>
-        <div class="other" id="other" hidden>
+        <p class="also on-android">Esiste anche la versione per Windows, la più completa.
+          <a href="#versioni">Confronto</a> · <button class="linkbtn js-share" type="button" data-l="Invia il link al PC">Invia il link al PC</button></p>
+        <div class="other on-altro">
           <iconify-icon icon="lucide:monitor-smartphone"></iconify-icon>
-          <div>Spoopify si installa su un PC con Windows. Per proseguire, aprire questa pagina dal computer.
-            <div><button class="btn btn-ghost btn-sm" id="share" type="button"><iconify-icon icon="lucide:share-2"></iconify-icon><span>Condividi il link</span></button></div></div>
+          <div>Spoopify è disponibile per Windows e per Android. Per installarlo, aprire questa pagina da un PC con Windows o da un telefono Android.
+            <div><button class="btn btn-ghost btn-sm js-share" type="button" data-l="Condividi il link"><iconify-icon icon="lucide:share-2"></iconify-icon><span>Condividi il link</span></button></div></div>
         </div>
         <div class="meta">
-          <span><iconify-icon icon="lucide:monitor"></iconify-icon>Windows 10 e 11, 64 bit</span>
-          <span id="ver" hidden><iconify-icon icon="lucide:sparkles"></iconify-icon><span></span></span>
+          <span class="on-win"><iconify-icon icon="lucide:monitor"></iconify-icon>Windows 10 e 11, 64 bit</span>
+          <span class="on-win" id="ver" hidden><iconify-icon icon="lucide:sparkles"></iconify-icon><span></span></span>
+          <span class="on-android"><iconify-icon icon="lucide:smartphone"></iconify-icon>Android 8 o successivo</span>
+          <span class="on-android"><iconify-icon icon="lucide:package"></iconify-icon>File APK, fuori da Google Play</span>
         </div>
       </div>
+
+      <div class="andshots hero-shots on-android">
+        <figure class="andshot s-l"><img src="and-playlist.webp" width="480" height="1006" alt="Schermata Playlist dell'app per Android"></figure>
+        <figure class="andshot s-c"><img src="and-libreria.webp" width="480" height="1006" alt="Schermata Musica dell'app per Android"></figure>
+        <figure class="andshot s-r"><img src="and-player.webp" width="480" height="1006" alt="Schermata del brano in riproduzione nell'app per Android"></figure>
+      </div>
+      <div class="eyebrow winlabel on-android">La versione per Windows</div>
 
       <div class="shot" id="shot" aria-label="Anteprima di Spoopify con una libreria di esempio" role="img">
         <div class="app" aria-hidden="true">
@@ -671,10 +754,50 @@
 
       <div class="strip">
         <div><iconify-icon icon="lucide:gift"></iconify-icon>Gratuito, senza account</div>
-        <div><iconify-icon icon="lucide:hard-drive"></iconify-icon>File MP3 sul proprio PC</div>
-        <div><iconify-icon icon="lucide:smartphone"></iconify-icon>App Android inclusa</div>
+        <div><iconify-icon icon="lucide:hard-drive"></iconify-icon>File MP3 sul proprio dispositivo</div>
+        <div><iconify-icon icon="lucide:monitor-smartphone"></iconify-icon>Per Windows e per Android</div>
         <div><iconify-icon icon="lucide:shield-check"></iconify-icon>Aggiornamenti firmati</div>
       </div>
+    </div>
+  </section>
+
+  <section class="block" id="versioni">
+    <div class="wrap">
+      <div class="head">
+        <div class="eyebrow">Due versioni</div>
+        <h2>Sul telefono, sul PC, o su entrambi.</h2>
+        <p>L'app per Android funziona anche da sola. La versione per Windows è la più completa. Insieme si sincronizzano.</p>
+      </div>
+      <div class="vers">
+        <div class="ver" style="--c:#38bdf8">
+          <div class="ver-h"><div class="ic"><iconify-icon icon="lucide:smartphone"></iconify-icon></div><h3>Android</h3></div>
+          <p class="ver-sub">Tutto sul telefono, senza bisogno di un PC.</p>
+          <ul class="ticks">
+            <li><iconify-icon icon="lucide:check"></iconify-icon><span>Libreria e ascolto offline</span></li>
+            <li><iconify-icon icon="lucide:check"></iconify-icon><span>Ricerca e aggiunta di nuovi brani</span></li>
+            <li><iconify-icon icon="lucide:check"></iconify-icon><span>Playlist</span></li>
+            <li><iconify-icon icon="lucide:check"></iconify-icon><span>Testi dei brani</span></li>
+            <li><iconify-icon icon="lucide:check"></iconify-icon><span>Aggiornamenti automatici</span></li>
+          </ul>
+          <a class="btn btn-primary on-android" href="https://github.com/Daxterminator/Spoopify_Releases/releases/latest/download/Spoopify.apk"><iconify-icon icon="lucide:download"></iconify-icon>Scarica per Android</a>
+          <button class="btn btn-ghost on-win js-qr" type="button"><iconify-icon icon="lucide:qr-code"></iconify-icon>Codice QR</button>
+        </div>
+        <div class="ver pc" style="--c:#a78bfa">
+          <div class="ver-h"><div class="ic"><iconify-icon icon="lucide:monitor"></iconify-icon></div><h3>Windows <span class="pill extra">La più completa</span></h3></div>
+          <p class="ver-sub">Tutto ciò che fa il telefono, e in più:</p>
+          <ul class="ticks">
+            <li><iconify-icon icon="lucide:plus"></iconify-icon><span>Gestione avanzata dei tag e generi automatici</span></li>
+            <li><iconify-icon icon="lucide:plus"></iconify-icon><span>Taglio di inizio e fine dei brani</span></li>
+            <li><iconify-icon icon="lucide:plus"></iconify-icon><span>Copertine e album originali</span></li>
+            <li><iconify-icon icon="lucide:plus"></iconify-icon><span>Mix DJ e Atmosfere</span></li>
+            <li><iconify-icon icon="lucide:plus"></iconify-icon><span>Destinazioni: chiavette USB, schede SD, cartelle</span></li>
+            <li><iconify-icon icon="lucide:plus"></iconify-icon><span>Visualizzatore e miniplayer</span></li>
+          </ul>
+          <a class="btn btn-primary js-dl on-win" href="https://github.com/Daxterminator/Spoopify_Releases/releases/latest/download/Spoopify-Setup.exe"><iconify-icon icon="lucide:download"></iconify-icon>Scarica per Windows</a>
+          <button class="btn btn-ghost on-android js-share" type="button" data-l="Invia il link al PC"><iconify-icon icon="lucide:share-2"></iconify-icon><span>Invia il link al PC</span></button>
+        </div>
+      </div>
+      <div class="vers-join"><iconify-icon icon="lucide:wifi"></iconify-icon><span>Insieme: la libreria del PC arriva sul telefono tramite la rete Wi-Fi di casa, senza cavi né cloud.</span></div>
     </div>
   </section>
 
@@ -773,7 +896,7 @@
       </div>
       <div class="features">
         <div class="feat" style="--c:#4cc3fa"><div class="ic"><iconify-icon icon="lucide:search"></iconify-icon></div>
-          <h3>Cerca e scarica</h3><p>Ricerca su YouTube di brani, playlist e Mix, con download in MP3 di uno o più risultati alla volta.</p></div>
+          <h3>Nuovi brani</h3><p>Brani aggiunti alla libreria per titolo o tramite un link, uno o più alla volta.</p></div>
         <div class="feat" style="--c:#a78bfa"><div class="ic"><iconify-icon icon="lucide:image"></iconify-icon></div>
           <h3>Tag e copertine</h3><p>Titolo, artista, album e copertina compilati automaticamente e salvati nel file.</p></div>
         <div class="feat" style="--c:#22c55e"><div class="ic"><iconify-icon icon="lucide:tags"></iconify-icon></div>
@@ -783,7 +906,7 @@
         <div class="feat" style="--c:#f68b1f"><div class="ic"><iconify-icon icon="lucide:audio-lines"></iconify-icon></div>
           <h3>Lettore integrato</h3><p>Coda, riproduzione casuale e tasti multimediali; il bagliore segue i colori della copertina.</p></div>
         <div class="feat" style="--c:#38bdf8"><div class="ic"><iconify-icon icon="lucide:smartphone"></iconify-icon></div>
-          <h3>Spoopify per Android</h3><p>La libreria sul telefono per l'ascolto offline, sincronizzata tramite Wi-Fi.</p></div>
+          <h3>Spoopify per Android</h3><p>La libreria sul telefono, anche senza PC; con un PC in rete, sincronizzata tramite Wi-Fi.</p></div>
         <div class="feat" style="--c:#facc15"><div class="ic"><iconify-icon icon="lucide:usb"></iconify-icon></div>
           <h3>Destinazioni</h3><p>Copie filtrate della libreria su chiavette USB, schede SD o cartelle di giochi, aggiornate a ogni sincronizzazione.</p></div>
         <div class="feat" style="--c:#2dd4bf"><div class="ic"><iconify-icon icon="lucide:monitor-smartphone"></iconify-icon></div>
@@ -803,18 +926,18 @@
           <div class="fchips"><span>Synthwave notturna</span><span>City pop</span><span>Drum and bass</span><span>Lo-fi</span></div>
         </div>
         <div class="queue">
-          <div class="qh">Download <small>3 brani</small></div>
+          <div class="qh">In arrivo <small>3 brani</small></div>
           <div class="q"><i data-k="glass-harbor"></i><div><b>Glass Harbor</b><span>Completato · tag, copertina e genere aggiunti</span></div><span class="st"><iconify-icon icon="lucide:check"></iconify-icon></span></div>
-          <div class="q run"><i data-k="green-line"></i><div><b>Green Line</b><span>Download in corso…</span><div class="bar2"><i></i></div></div></div>
+          <div class="q run"><i data-k="green-line"></i><div><b>Green Line</b><span>In corso…</span><div class="bar2"><i></i></div></div></div>
           <div class="q wait"><i data-k="notturno"></i><div><b>Notturno n. 7</b><span>In attesa</span></div><span class="st"><iconify-icon icon="lucide:clock"></iconify-icon></span></div>
         </div>
       </div>
       <div class="txt">
-        <div class="eyebrow">Cerca e scarica</div>
+        <div class="eyebrow">Nuovi brani</div>
         <h2>Dal titolo al brano completo.</h2>
-        <p>La ricerca propone video, playlist e Mix di YouTube. Ogni download diventa un file MP3 già pronto per la libreria.</p>
+        <p>Basta un titolo o un link: il brano entra in libreria come file MP3, già completo di tutto.</p>
         <ul class="ticks">
-          <li><iconify-icon icon="lucide:link"></iconify-icon><span>Ricerca per artista e titolo, oppure tramite il link di un video o di una playlist.</span></li>
+          <li><iconify-icon icon="lucide:link"></iconify-icon><span>Ricerca per artista e titolo, oppure tramite un link.</span></li>
           <li><iconify-icon icon="lucide:wand-sparkles"></iconify-icon><span>Titolo, artista, album, copertina e genere compilati automaticamente.</span></li>
           <li><iconify-icon icon="lucide:clipboard-list"></iconify-icon><span>Elenchi di brani o di link incollati in un'unica operazione.</span></li>
         </ul>
@@ -826,31 +949,22 @@
     <div class="wrap duo">
       <div class="txt">
         <div class="eyebrow">Spoopify per Android</div>
-        <h2>La stessa libreria, anche in tasca.</h2>
-        <p>L'app per Android si installa inquadrando un codice QR e riceve dal PC i brani scelti: l'intera libreria, un tag o una destinazione.</p>
+        <h2>Sul telefono, con o senza PC.</h2>
+        <p>Al primo avvio l'app chiede come usarla: <span class="k">Solo sul telefono</span> oppure <span class="k">Collega un PC</span>.</p>
         <ul class="ticks">
-          <li><iconify-icon icon="lucide:wifi"></iconify-icon><span>Sincronizzazione tramite la rete Wi-Fi di casa, senza cavi né cloud.</span></li>
+          <li><iconify-icon icon="lucide:smartphone"></iconify-icon><span>Da sola: ricerca, libreria, playlist e testi direttamente sul telefono.</span></li>
+          <li><iconify-icon icon="lucide:wifi"></iconify-icon><span>Con un PC in rete: riceve l'intera libreria, un tag o una destinazione tramite Wi-Fi, trasferendo solo le differenze.</span></li>
           <li><iconify-icon icon="lucide:cloud-off"></iconify-icon><span>Ascolto offline: i brani restano sul telefono.</span></li>
-          <li><iconify-icon icon="lucide:zap"></iconify-icon><span>Le sincronizzazioni successive trasferiscono solo le differenze.</span></li>
         </ul>
+        <div class="cta" style="justify-content:flex-start;margin-top:26px">
+          <a class="btn btn-primary on-android" href="https://github.com/Daxterminator/Spoopify_Releases/releases/latest/download/Spoopify.apk"><iconify-icon icon="lucide:download"></iconify-icon>Scarica per Android</a>
+          <button class="btn btn-ghost on-win js-qr" type="button"><iconify-icon icon="lucide:qr-code"></iconify-icon>Codice QR</button>
+        </div>
       </div>
-      <div class="phone-stage" aria-hidden="true">
-        <div class="float a"><iconify-icon icon="lucide:wifi"></iconify-icon>Stessa rete Wi-Fi</div>
-        <div class="float b"><iconify-icon icon="lucide:cloud-off"></iconify-icon>Ascolto offline</div>
-        <div class="phone"><div class="screen">
-          <div class="sb"><span>21:47</span><span><iconify-icon icon="lucide:wifi"></iconify-icon> <iconify-icon icon="lucide:battery-medium"></iconify-icon></span></div>
-          <div class="ph"><b>Spoop<span class="ify">ify</span></b><small>1.284 brani · 9,8 GB</small></div>
-          <div class="sync"><iconify-icon icon="lucide:refresh-cw"></iconify-icon>3 brani nuovi in arrivo</div>
-          <div class="rows">
-            <div class="row"><i data-k="hyperdrive"></i><div><b>Hyperdrive</b><span>Kairo feat. Mika Sun</span></div></div>
-            <div class="row now"><i data-k="luci-di-marea"></i><div><b>Luci di marea</b><span>Nora Vale</span></div></div>
-            <div class="row"><i data-k="sakura-signal"></i><div><b>Sakura Signal</b><span>Aoi Hoshino</span></div></div>
-            <div class="row"><i data-k="glass-harbor"></i><div><b>Glass Harbor</b><span>Mira Kono</span></div></div>
-            <div class="row"><i data-k="green-line"></i><div><b>Green Line</b><span>Tide Pool</span></div></div>
-            <div class="row"><i data-k="notturno"></i><div><b>Notturno n. 7</b><span>Trio Lanterna</span></div></div>
-          </div>
-          <div class="mini"><i data-k="luci-di-marea"></i><b>Luci di marea</b><iconify-icon icon="lucide:pause"></iconify-icon></div>
-        </div></div>
+      <div class="andshots not-android">
+        <figure class="andshot s-l"><img src="and-playlist.webp" width="480" height="1006" loading="lazy" alt="Schermata Playlist dell'app per Android"></figure>
+        <figure class="andshot s-c"><img src="and-libreria.webp" width="480" height="1006" loading="lazy" alt="Schermata Musica dell'app per Android"></figure>
+        <figure class="andshot s-r"><img src="and-player.webp" width="480" height="1006" loading="lazy" alt="Schermata del brano in riproduzione nell'app per Android"></figure>
       </div>
     </div>
   </section>
@@ -860,16 +974,20 @@
       <div class="head">
         <div class="eyebrow">Guida rapida</div>
         <h2>Dall'installazione al primo brano.</h2>
-        <p>Sei passaggi, pochi minuti.</p>
+        <p>Pochi minuti, su Windows e su Android.</p>
       </div>
 
+      <div class="guides">
+      <div class="g-win">
+      <h3 class="gtitle"><iconify-icon icon="lucide:monitor"></iconify-icon>Su Windows</h3>
       <div class="steps">
         <div class="step">
           <div class="dot">1</div>
           <div>
             <h3>Scaricare il programma di installazione</h3>
-            <p>Selezionare <span class="k">Scarica per Windows</span> e aprire il file <span class="k">Spoopify-Setup.exe</span> al termine del download.</p>
-            <a class="btn btn-ghost btn-sm js-dl" href="https://github.com/Daxterminator/Spoopify_Releases/releases/latest/download/Spoopify-Setup.exe"><iconify-icon icon="lucide:download"></iconify-icon>Scarica per Windows</a>
+            <p>Dal PC, selezionare <span class="k">Scarica per Windows</span> e aprire il file <span class="k">Spoopify-Setup.exe</span>.</p>
+            <a class="btn btn-ghost btn-sm js-dl on-win" href="https://github.com/Daxterminator/Spoopify_Releases/releases/latest/download/Spoopify-Setup.exe"><iconify-icon icon="lucide:download"></iconify-icon>Scarica per Windows</a>
+            <button class="btn btn-ghost btn-sm on-android js-share" type="button" data-l="Invia il link al PC"><iconify-icon icon="lucide:share-2"></iconify-icon><span>Invia il link al PC</span></button>
           </div>
           <div class="ill"><div class="win">
             <div class="wt"><iconify-icon icon="lucide:download"></iconify-icon>Download recenti</div>
@@ -933,9 +1051,9 @@
         <div class="step">
           <div class="dot">5</div>
           <div>
-            <h3>Scaricare il primo brano</h3>
-            <p>In <span class="k">Cerca e scarica</span> inserire artista e titolo, oppure incollare il link di un video o di una playlist di YouTube.</p>
-            <p>Il brano viene scaricato in MP3 e compare nella libreria con copertina e genere.</p>
+            <h3>Aggiungere il primo brano</h3>
+            <p>In <span class="k">Cerca e scarica</span> inserire artista e titolo, oppure incollare un link.</p>
+            <p>Il brano compare nella libreria come file MP3, con copertina e genere.</p>
           </div>
           <div class="ill"><div class="search">
             <div class="sbox"><div class="in"><span id="typed">Nora Vale luci di marea</span><span class="caret"></span></div><div class="go">Cerca</div></div>
@@ -951,14 +1069,55 @@
           <div>
             <span class="tag">Facoltativo</span>
             <h3>Collegare il telefono</h3>
-            <p>Aprire <span class="k">Sincronizza › Collega un telefono</span> e inquadrare il codice QR con la fotocamera del telefono Android, connesso alla stessa rete Wi-Fi.</p>
-            <p>Toccare <span class="k">Scarica l'app</span> e confermare l'installazione: l'app non proviene da Google Play, quindi Android chiede una conferma.</p>
+            <p>Aprire <span class="k">Sincronizza › Collega un telefono</span> e inquadrare il codice QR con il telefono Android, connesso alla stessa rete Wi-Fi.</p>
+            <p>Con l'app già installata, scegliere <span class="k">Collega un PC</span>. In caso contrario, toccare <span class="k">Scarica l'app</span>.</p>
           </div>
           <div class="ill"><div class="qr">
             <div class="code" id="qr" aria-hidden="true"></div>
-            <div class="mini-phone"><div><div><img src="icona.png" alt="">Spoopify per Android<span>Scarica l'app</span></div></div></div>
+            <div class="mini-phone"><div><div><img src="icona.png" alt="">Spoopify per Android<span>Collega un PC</span></div></div></div>
           </div></div>
         </div>
+      </div>
+      </div>
+
+      <div class="g-and">
+      <h3 class="gtitle"><iconify-icon icon="lucide:smartphone"></iconify-icon>Su Android</h3>
+      <div class="steps">
+        <div class="step">
+          <div class="dot">1</div>
+          <div>
+            <h3>Scaricare l'app</h3>
+            <p class="on-android">Selezionare <span class="k">Scarica per Android</span>. Se il browser chiede conferma per il tipo di file, proseguire.</p>
+            <p class="not-android">Inquadrare il codice QR con la fotocamera del telefono, oppure aprire questa pagina dal telefono.</p>
+            <a class="btn btn-ghost btn-sm on-android" href="https://github.com/Daxterminator/Spoopify_Releases/releases/latest/download/Spoopify.apk"><iconify-icon icon="lucide:download"></iconify-icon>Scarica per Android</a>
+          </div>
+          <div class="ill not-android"><div class="qr">
+            <div class="code real"><img src="qr-android.svg" width="132" height="132" alt="Codice QR per scaricare Spoopify per Android"></div>
+            <div class="mini-phone"><div><div><img src="icona.png" alt="">Spoopify.apk<span>Apri</span></div></div></div>
+          </div></div>
+        </div>
+
+        <div class="step">
+          <div class="dot">2</div>
+          <div>
+            <h3>Consentire l'installazione</h3>
+            <p>Aprire il file scaricato. L'app non proviene da Google Play: la prima volta Android chiede di consentire l'installazione da questa origine.</p>
+            <p>Se richiesto, selezionare <span class="k">Impostazioni</span>, attivare il consenso e tornare indietro. Alla domanda <span class="k">Vuoi installare l'app?</span> toccare <span class="k">Installa</span>.</p>
+            <div class="note"><iconify-icon icon="lucide:info"></iconify-icon><span>Il consenso vale solo per il browser usato per il download e si revoca dalle impostazioni di Android.</span></div>
+          </div>
+          <div class="ill"><img class="andreal" src="guida-and-installa.webp" width="560" height="372" loading="lazy" alt="Riquadro di Android «Vuoi installare l'app?» con il pulsante Installa"></div>
+        </div>
+
+        <div class="step">
+          <div class="dot">3</div>
+          <div>
+            <h3>Aprire Spoopify</h3>
+            <p>Al primo avvio scegliere <span class="k">Solo sul telefono</span>, per usare l'app da sola, oppure <span class="k">Collega un PC</span>, per ricevere la libreria della versione Windows.</p>
+          </div>
+          <div class="ill"><img class="andreal" src="guida-and-avvio.webp" width="560" height="532" loading="lazy" alt="Schermata del primo avvio di Spoopify con le scelte Solo sul telefono e Collega un PC"></div>
+        </div>
+      </div>
+      </div>
       </div>
     </div>
   </section>
@@ -994,9 +1153,14 @@
         <details><summary>È possibile usare una libreria già esistente?</summary>
           <div><p>Sì. Al primo avvio, o in seguito da <span class="k">Impostazioni › Libreria</span>, è possibile indicare una cartella che contiene già file MP3. Tag, copertine e generi vengono letti dai file.</p></div></details>
         <details><summary>Quali sono i requisiti?</summary>
-          <div><p>Windows 10 o Windows 11 a 64 bit e una connessione a Internet per il primo avvio, la ricerca e il download. Python 3 viene installato automaticamente, se non presente. Per l'app: un telefono Android connesso alla stessa rete Wi-Fi del PC.</p></div></details>
+          <div><p>Su PC: Windows 10 o Windows 11 a 64 bit e una connessione a Internet per il primo avvio e per la ricerca di nuovi brani. Python 3 viene installato automaticamente, se non presente.</p>
+          <p>Su telefono: Android 8 o successivo. Per la sincronizzazione, PC e telefono connessi alla stessa rete Wi-Fi.</p></div></details>
+        <details><summary>Per usare l'app Android serve un PC?</summary>
+          <div><p>No. Con <span class="k">Solo sul telefono</span> l'app funziona da sola: libreria, nuovi brani, playlist e testi. Con <span class="k">Collega un PC</span> riceve la libreria della versione Windows, che resta la più completa.</p></div></details>
+        <details><summary>Perché Android chiede una conferma durante l'installazione?</summary>
+          <div><p>L'app non è distribuita su Google Play: Android chiede di consentire l'installazione dal browser usato per il download. Gli aggiornamenti successivi sono verificati tramite firma digitale.</p></div></details>
         <details><summary>Esiste una versione per iPhone o macOS?</summary>
-          <div><p>No. Spoopify è disponibile per Windows, con l'app di accompagnamento per Android.</p></div></details>
+          <div><p>No. Spoopify è disponibile per Windows e per Android.</p></div></details>
         <details><summary>Come si disinstalla?</summary>
           <div><p>Da <span class="k">Impostazioni di Windows › App › App installate</span>, selezionare <span class="k">Spoopify</span> e quindi <span class="k">Disinstalla</span>. La libreria musicale non viene eliminata.</p></div></details>
       </div>
@@ -1008,10 +1172,17 @@
       <div class="tiles" id="tiles2" aria-hidden="true"></div>
       <img src="icona.png" alt="">
       <h2>Bastano pochi minuti.</h2>
-      <p>Il programma di installazione configura tutto il necessario, Python compreso.</p>
+      <p class="on-win">Il programma di installazione configura tutto il necessario, Python compreso.</p>
+      <p class="on-android">Un solo file da installare, nessun account.</p>
+      <p class="on-altro">Disponibile per Windows e per Android.</p>
       <div class="cta">
-        <a class="btn btn-primary js-dl" href="https://github.com/Daxterminator/Spoopify_Releases/releases/latest/download/Spoopify-Setup.exe">
+        <a class="btn btn-primary js-dl on-win" href="https://github.com/Daxterminator/Spoopify_Releases/releases/latest/download/Spoopify-Setup.exe">
           <iconify-icon icon="lucide:download"></iconify-icon>Scarica per Windows</a>
+        <button class="btn btn-ghost on-win js-qr" type="button"><iconify-icon icon="lucide:smartphone"></iconify-icon>Anche per Android</button>
+        <a class="btn btn-primary on-android" href="https://github.com/Daxterminator/Spoopify_Releases/releases/latest/download/Spoopify.apk">
+          <iconify-icon icon="lucide:download"></iconify-icon>Scarica per Android</a>
+        <button class="btn btn-ghost on-android js-share" type="button" data-l="Invia il link al PC"><iconify-icon icon="lucide:share-2"></iconify-icon><span>Invia il link al PC</span></button>
+        <button class="btn btn-ghost on-altro js-share" type="button" data-l="Condividi il link"><iconify-icon icon="lucide:share-2"></iconify-icon><span>Condividi il link</span></button>
       </div>
     </div>
   </div>
@@ -1024,9 +1195,17 @@
       <a href="guida.html">Guida completa</a>
       <a href="https://github.com/Daxterminator/Spoopify_Releases/releases">Versioni</a>
     </nav>
-    <span>Destinato all'uso personale. Scaricare esclusivamente contenuti per i quali si dispone dei diritti necessari.</span>
+    <span>Destinato all'uso personale, con contenuti per i quali si dispone dei diritti necessari.</span>
   </div>
 </footer>
+
+<dialog class="qrdlg" id="qrdlg" aria-labelledby="qrdlg-t">
+  <h3 id="qrdlg-t">Spoopify per Android</h3>
+  <p>Inquadrare il codice con la fotocamera del telefono.</p>
+  <img src="qr-android.svg" width="208" height="208" alt="Codice QR per scaricare Spoopify per Android">
+  <ol><li>Scaricare il file e aprirlo.</li><li>Consentire l'installazione: l'app non proviene da Google Play.</li><li>Aprire Spoopify.</li></ol>
+  <div class="row"><a class="btn btn-ghost btn-sm" href="#guida" data-close>Guida</a><button class="btn btn-primary btn-sm" type="button" data-close>Chiudi</button></div>
+</dialog>
 
 <script>
 (() => {
@@ -1142,19 +1321,24 @@
     setInterval(() => { if (wait) { wait--; return; } i = i >= full.length ? 0 : i + 1; typed.textContent = full.slice(0, i); if (i === full.length) wait = 25; }, 90);
   }
 
-  // dispositivi diversi da un PC Windows: il programma non è installabile qui, il link va aperto dal computer
-  const other = document.getElementById('other'), share = document.getElementById('share');
-  if (!/Windows/i.test(navigator.userAgent)) {
-    other.hidden = false;
-    const label = share.querySelector('span'), url = location.href.split('#')[0];
-    if (!navigator.share) label.textContent = 'Copia il link';
-    share.addEventListener('click', async () => {
+  // «Invia il link al PC» / «Condividi il link»: condivisione del dispositivo, altrimenti copia negli appunti
+  const url = location.origin + location.pathname;
+  document.querySelectorAll('.js-share').forEach(b => {
+    const label = b.querySelector('span') || b, base = b.dataset.l;
+    b.addEventListener('click', async () => {
       try {
         if (navigator.share) await navigator.share({ title: 'Spoopify', url });
-        else { await navigator.clipboard.writeText(url); label.textContent = 'Link copiato'; setTimeout(() => label.textContent = 'Copia il link', 2500); }
+        else { await navigator.clipboard.writeText(url); label.textContent = 'Link copiato'; setTimeout(() => label.textContent = base, 2500); }
       } catch {}
     });
-  }
+  });
+
+  // codice QR per Android (da PC)
+  const qrdlg = document.getElementById('qrdlg');
+  if (qrdlg && qrdlg.showModal) {
+    document.querySelectorAll('.js-qr').forEach(b => b.addEventListener('click', () => qrdlg.showModal()));
+    qrdlg.addEventListener('click', e => { if (e.target === qrdlg || e.target.closest('[data-close]')) qrdlg.close(); });
+  } else document.querySelectorAll('.js-qr').forEach(b => b.addEventListener('click', () => { location.hash = '#guida'; }));
 
   // data e dimensione dell'ultima versione pubblicata (se GitHub non risponde, la pagina resta valida)
   fetch('https://api.github.com/repos/Daxterminator/Spoopify_Releases/releases/latest')
